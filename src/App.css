@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+
+body {
+  background-color: white; /* remove empty @apply */
+}
+
+.leaflet-popup-content {
+  @apply first-letter:uppercase text-red-600 font-bold; /* add semicolon */
+}
